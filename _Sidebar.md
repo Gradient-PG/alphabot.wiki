@@ -1,9 +1,9 @@
 # Robomaster wiki
 * [Home][home]
+* [Working with git][git]
 * [Documenting the code][documenting]
 * [Pre-commit hooks and CI checks][precommit]
 * [Pull requests][pull-requests]
-* [Working with git][git]
 
 [home]: https://github.com/Gradient-PG/robomaster/wiki
 [documenting]: https://github.com/Gradient-PG/robomaster/wiki/Documenting-the-code
