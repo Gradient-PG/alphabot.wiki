@@ -1,5 +1,3 @@
-# Documenting the code
-
 Student projects have a specific nature of short cadences and high personnel rotation, hence it is vital to remember about documenting your code properly, so that when another pack of students look at your code in the future, they can instantly understand what its general purpose is. To ensure that, we recommend documenting your code in following ways.
 
 ## Docstrings
