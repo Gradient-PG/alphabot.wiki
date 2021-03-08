@@ -14,4 +14,4 @@ Include all important user features of your code in README file. It is the first
 
 ## Comments
 
-Inline comments can be helpful to understand the reason for a particular complicated line of code. Please make sure to keep them succinct and a general rule of thumb is - try to write code understandable enough so that you don't need to write comments.
+Inline comments can be helpful to understand the reason for a particular complicated line of code. Please make sure to keep them succinct and a general rule of thumb is - don't explain your implementation but your **intention**.
