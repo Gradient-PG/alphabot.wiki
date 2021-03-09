@@ -43,6 +43,8 @@ def cool_method(param: 'CustomClass'):
     pass
 ```
 
+Please refer to [PEP-484](https://www.python.org/dev/peps/pep-0484/) for more detailed info.
+
 ## Variable names
 
 Proper variable naming can save a lot of time understanding what the purpose of your code is. Instead of naming variables as `i`, `x` or `t1`, give them longer descriptive names e.g. `current_sample_gradient` or `EPOCHS_NUMBER`. Please refer to [PEP-8](https://www.python.org/dev/peps/pep-0008/) for more detailed info.
