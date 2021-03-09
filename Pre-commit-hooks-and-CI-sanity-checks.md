@@ -31,6 +31,27 @@ In `.pre-commit-config.yaml` we have following check enabled:
 * `mypy` - static typing analysis
 * `black` - code reformatter
 
+## Example output
+
+Here is and example of how a successful run of pre-commit hooks looks like.
+```
+$ pre-commit run --all-files
+black....................................................................Passed
+Check docstring is first.................................................Passed
+Check JSON...........................................(no files to check)Skipped
+Check for merge conflicts................................................Passed
+Check Yaml...............................................................Passed
+Debug Statements (Python)................................................Passed
+Fix End of Files.........................................................Passed
+Trim Trailing Whitespace.................................................Passed
+Fix requirements.txt.....................................................Passed
+flake8...................................................................Passed
+pyupgrade................................................................Passed
+check for not-real mock methods..........................................Passed
+type annotations not comments............................................Passed
+mypy.....................................................................Passed
+```
+
 # CI sanity checks
 
 Our project has CI sanity checks enabled, meaning that on each push/pull request to main, it will run a set of tests to check if test seems to be of working quality. You will not be able to merge a pull request to main until it passes this tests. You can check your current CI run in `Actions` tab.
