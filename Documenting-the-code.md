@@ -6,7 +6,42 @@ Each module, class and method should contain a docstring describing its purpose.
 
 ## Typing
 
-WIP
+Even though Python is a dynamically typed language, it is highly advised to include proper typing in your code. It limits the number of ambiguities connected to what the actual parameters should be. Imagine this example:
+
+```
+def set_pixel(coords):
+    self.pixel_x = coords[0]
+    self.pixel_y = coords[1]
+```
+
+When you are the author of this piece of code, you can probably guess what you should pass as `coords`, but will you remember it after a year? Will someone who looks at this code for the first time know it? Should it be a list or a tuple? Should it be an iterable of integers or floats? This is when typing comes in handy.
+
+```
+def set_pixel(coords: typing.Tuple[int, int]):
+    self.pixel_x = coords[0]
+    self.pixel_y = coords[1]
+```
+
+All clear now! It's obvious you have to pass a tuple of integers. You can also specify your custom typing objects:
+
+```
+from your_module import CustomClass
+
+def cool_method(param: 'CustomClass'):
+    pass
+```
+
+If you only use CustomClass for type hinting, it is advised to import it using `TYPE_CHECKING`. This way, it will only be imported during checking type hints e.g. when running `mypy` and not when running the module itself. It will save you redundant module importing.
+
+```
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    from your_module import CustomClass
+
+def cool_method(param: 'CustomClass'):
+    pass
+```
 
 ## Variable names
 
