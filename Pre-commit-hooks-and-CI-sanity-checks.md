@@ -56,7 +56,7 @@ mypy.....................................................................Passed
 
 Our project has CI sanity checks enabled, meaning that on each push/pull request to main, it will run a set of tests to check if test seems to be of working quality. You will not be able to merge a pull request to main until it passes this tests. You can check your current CI run in `Actions` tab.
 
-## Currently configured tests
+## Currently configured CI checks
 * `black`
 * `flake8`
 * `mypy`
