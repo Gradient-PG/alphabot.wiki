@@ -1,5 +1,7 @@
 # Welcome to the Robomaster wiki!
 
+Please refer to pages linked below for the set of guidelines on developing code in our project.
+
 ## Table of contents
 * [Working with git][git]
 * [Documenting the code][documenting]
