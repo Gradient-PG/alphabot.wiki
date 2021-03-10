@@ -13,6 +13,7 @@ Hooks are now configured and will run before each commit!
 ## Pre-commit hooks tips
 
 * By default, hooks **will only run for files staged for commit**
+* When hooks change the files, they are not automatically updated in files staged for commit, therefore you have to run `git add -u` to include those changes before trying to commit them again
 * To commit files without running hooks, execute `git commit --no-verify` (**make sure you really want to do it!**)
 * To run hooks on all files, execute `pre-commit run --all-files`
 
