@@ -19,5 +19,5 @@
 |   requirements-dev.txt
 |   requirements-test.txt
 |   requirements.txt
-|   setup.cfg  --> config for flake8 and mypy
+\   setup.cfg  --> config for flake8 and mypy
 ```
