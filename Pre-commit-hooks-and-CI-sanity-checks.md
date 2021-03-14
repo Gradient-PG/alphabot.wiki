@@ -4,9 +4,9 @@ Pre-commit hooks enable us to run code-quality checks before committing files to
 
 1. Activate your virtual environment
 2. Install pre-commit
-   * pip install -r requirements-dev.txt
+   * `pip install -r requirements-dev.txt`
 3. Install pre-commit hooks configuration
-   * pre-commit install
+   * `pre-commit install`
 
 Hooks are now configured and will run before each commit!
 
