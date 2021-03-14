@@ -34,7 +34,7 @@ In `.pre-commit-config.yaml` we have following check enabled:
 
 ## Example output
 
-Here is and example of how a successful run of pre-commit hooks looks like.
+Here is an example of how a successful run of pre-commit hooks looks like.
 ```
 $ pre-commit run --all-files
 black....................................................................Passed
