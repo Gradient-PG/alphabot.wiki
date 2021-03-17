@@ -1,7 +1,8 @@
 ```
 +---.github
-|   \---workflows
-|           main.yml   --> config for GitHub Actions
+│   ├── pull_request_template.md  --> template for new pull requests
+│   └── workflows          
+│       └── main.yml  --> config for GitHub Actions
 |
 +---examples  --> directory for code examples with simple usage of our code
 |       README.md
