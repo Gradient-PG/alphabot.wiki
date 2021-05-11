@@ -1,4 +1,4 @@
-# Welcome to the Robomaster wiki!
+# Welcome to the Alphabot wiki!
 
 Please refer to pages linked below for a set of guidelines on developing code in our project.
 
