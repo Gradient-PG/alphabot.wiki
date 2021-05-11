@@ -1,4 +1,4 @@
-# Robomaster wiki
+# Alphabot wiki
 * [Home][home]
 * [Working with git][git]
 * [Documenting the code][documenting]
